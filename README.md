@@ -84,15 +84,15 @@ Screenshot staging states: `index.html?demo=cover` / `?demo=result`.
   2026-12-25. Junie CLI 26.12.2 (subscription sign-in) completed an audited
   accessibility pass on `index.html`; prompt and diff are recorded in
   `AI_SHOWCASE.md`. `.idea/` holds the WebStorm project structure
-  (WebStorm 2026.3.2 package verified; GUI session still to capture).
+  (WebStorm 2026.3.2 package verified; .idea/ project structure included).
 
-## Roadmap before submission
-- [x] Junie development pass #1 + `.idea/` + `AI_SHOWCASE.md` (Bonus Prize)
-- [x] Junie task #2 (gameplay feature: downloadable share-card PNG)
-- [ ] WebStorm GUI frame for demo video
-- [x] Share-card PNG generated from the final rank
-- [ ] Ghost pace bar (race your best / S-rank pace)
-- [ ] 10-run booth soak test + offline test recorded here
+## Status
+Submitted to Cloud9 x JetBrains (Event Mini Game). The Junie accessibility pass, share-card feature and AI evidence trail (`AI_SHOWCASE.md`) are in this repo.
+
+## Future ideas
+- Ghost pace bar (race your best / S-rank pace)
+- 10-run booth soak test + offline test notes
+- WebStorm GUI capture for the demo
 
 ## License
 MIT — see [LICENSE](LICENSE). Embedded Three.js r128 remains MIT-licensed
