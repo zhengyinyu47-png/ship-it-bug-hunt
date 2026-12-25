@@ -1,0 +1,9 @@
+# Local backups and build leftovers — the game is a single self-contained
+# index.html (Three.js is embedded inline), so none of these are needed.
+*.bak
+vendor/
+node_modules/
+.DS_Store
+*.log
+*.tmp
+.idea/workspace.xml
